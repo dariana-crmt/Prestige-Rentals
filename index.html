@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Rentals - Renta de Vehículos Exclusivos</title>
+    <meta name="description" content="Prestige Rentals - Renta de autos de lujo, helicópteros, yates y aviones privados. Experiencias VIP, servicio corporativo y reservas 24/7.">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#inicio" class="logo">PRESTIGE <span>RENTALS</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#flota">Flota</a></li>
+                <li><a href="#reseñas">Reseñas</a></li>
+                <li><a href="#experiencias">Experiencias</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#reserva" class="btn-nav">¡Renta ahora!</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate-pop-in">Viaja con estilo, lujo y comodidad</h1>
+                <p class="animate-pop-in">Autos de alta gama, helicópteros, yates y jets privados. Reservas corporativas y experiencias a medida, 24/7.</p>
+                <div class="hero-buttons animate-pop-in">
+                    <a href="#flota" class="btn-primary">Explorar Flota</a>
+                    <a href="#reserva" class="btn-secondary">Reservar Ahora</a>
+                </div>
+                <div class="hero-features animate-delay-1 animate-pop-in" style="margin-top:1.5rem; display:flex; gap:1rem; flex-wrap:wrap;">
+                    <span class="btn" style="background:transparent; border:1px solid rgba(0,0,0,0.06);">Seguridad certificada</span>
+                    <span class="btn" style="background:transparent; border:1px solid rgba(0,0,0,0.06);">Pilotos profesionales</span>
+                    <span class="btn" style="background:transparent; border:1px solid rgba(0,0,0,0.06);">Reservas inmediatas</span>
+                    <span class="btn" style="background:transparent; border:1px solid rgba(0,0,0,0.06);">Experiencia premium</span>
+
+                </div>
+            </div>
+            <div class="hero-image animate-pop-in">
+                <!-- Placeholder: reemplaza img/vehicles-hero.jpg por tu imagen real -->
+                <img src="img/lgootravell.png" alt="Prestige Rentals - Flota premium">
+                
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestra <span>Misión</span></h2>
+                <p>Ofrecer transporte premium y experiencias personalizadas, garantizando seguridad, puntualidad y confort en cada servicio.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card animate-fade-in">
+                    <div class="icon-circle">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Seguridad</h3>
+                    <p>Mantenimiento riguroso y protocolos certificados para cada vehículo y tripulación.</p>
+                </div>
+                <div class="about-card animate-fade-in">
+                    <div class="icon-circle">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Lujo</h3>
+                    <p>Flota seleccionada de marcas premium para una experiencia exclusiva.</p>
+                </div>
+                <div class="about-card animate-fade-in">
+                    <div class="icon-circle">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Atención</h3>
+                    <p>Asesores especializados que diseñan servicios a la medida para clientes y empresas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros <span>Servicios</span></h2>
+                <p>Soluciones flexibles de movilidad para ocio, negocios y eventos especiales.</p>
+            </div>
+            <div class="services-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="tab1">Autos de Lujo</button>
+                    <button class="tab-btn" data-tab="tab2">Helicópteros & Jets</button>
+                    <button class="tab-btn" data-tab="tab3">Yates & Barcos</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="tab1">
+                        <div class="service-details">
+                            <div class="service-text">
+                                <h3>Renta de autos de alta gama</h3>
+                                <p>Flota de superdeportivos, sedanes ejecutivos y SUVs de lujo con opción de chofer o self-drive.</p>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> Entrega a domicilio y en aeropuertos</li>
+                                    <li><i class="fas fa-check-circle"></i> Seguros y asistencia 24/7</li>
+                                    <li><i class="fas fa-check-circle"></i> Planes corporativos y eventos</li>
+                                </ul>
+                                <a href="#flota" class="btn-primary">Ver autos</a>
+                            </div>
+                            <div class="service-image">
+                                <img src="img/Renta de autos de alta gama.jpg" alt="">
+                                <div class="image-placeholder"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab2">
+                        <div class="service-details">
+                            <div class="service-text">
+                                <h3>Renta de helicópteros y jets privados</h3>
+                                <p>Traslados corporativos, vuelos turísticos y alquiler de jets y helicópteros para rutas nacionales e internacionales.</p>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> Tripulación profesional y certificada</li>
+                                    <li><i class="fas fa-check-circle"></i> Servicios puerta a puerta</li>
+                                    <li><i class="fas fa-check-circle"></i> Planes de emergencia y apoyo logístico</li>
+                                </ul>
+                                <a href="#flota" class="btn-primary">Ver aeronaves</a>
+                            </div>
+                            <div class="service-image">
+                                <img src="img/jet privadooo.png" alt="">
+                                <div class="image-placeholder"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab3">
+                        <div class="service-details">
+                            <div class="service-text">
+                                <h3>Renta de yates y embarcaciones</h3>
+                                <p>Yates de día, cruceros privados y eventos náuticos con tripulación y catering a bordo.</p>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> Rutas personalizadas</li>
+                                    <li><i class="fas fa-check-circle"></i> Catering y eventos a bordo</li>
+                                    <li><i class="fas fa-check-circle"></i> Seguridad y permisos completados</li>
+                                </ul>
+                                <a href="#flota" class="btn-primary">Ver yates</a>
+                            </div>
+                            <div class="service-image">
+                                <img src="img/Renta de yates y embarcaciones.jpg" alt="">
+                                <div class="image-placeholder"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Flota (Productos) -->
+    <section class="products" id="flota">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestra <span>Flota</span></h2>
+                <p>Seleccionamos vehículos y embarcaciones de las mejores marcas para cada ocasión.</p>
+            </div>
+            <div class="product-carousel">
+                <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="carousel-track">
+                    <!-- Card 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/2.jpg" alt="Lamborghini Aventador">
+                            <span class="organic-badge">Seguridad</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Lamborghini Aventador</h3>
+                            <p>Superdeportivo de alto rendimiento. Ideal para eventos y experiencias de manejo.</p>
+                            <div class="product-footer">
+                                <span class="price">Lps 4,200 / día</span>
+                                <button class="btn-cart"><i class="fas fa-car"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/1.jpg" alt="Ferrari Portofino">
+                            <span class="organic-badge">Experiencia</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Ferrari Portofino</h3>
+                            <p>Convertible de lujo para recorridos costeros y eventos exclusivos.</p>
+                            <div class="product-footer">
+                                <span class="price">Lps 5,000 / día</span>
+                                <button class="btn-cart"><i class="fas fa-car"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/Captura de pantalla 2025-09-23 230235.png" alt="Helicóptero Bell 429">
+                            <span class="organic-badge">Vuelos privados</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Helicóptero Bell 429</h3>
+                            <p>Traslados rápidos y tours panorámicos con capacidad para 5 pasajeros.</p>
+                            <div class="product-footer">
+                                <span class="price">Lps 600 / hora</span>
+                                <button class="btn-cart"><i class="fas fa-helicopter"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/Jet Privado Gulfstream G6500000.webp" alt="Jet Privado Gulfstream G650">
+                            <span class="organic-badge">Charter</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Gulfstream G650</h3>
+                            <p>Jet intercontinental con lujo y autonomía para viajes ejecutivos.</p>
+                            <div class="product-footer">
+                                <span class="price">Cotizar por ruta</span>
+                                <button class="btn-cart"><i class="fas fa-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/Yate Sunseeker.jpg" alt="Yate Sunseeker">
+                            <span class="organic-badge">Eventos</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Yate Sunseeker</h3>
+                            <p>Yate para eventos privados, cruceros y celebraciones con tripulación y catering.</p>
+                            <div class="product-footer">
+                                <span class="price">Lps 6,500 / día</span>
+                                <button class="btn-cart"><i class="fas fa-ship"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section  id="reseñas" class="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo que dicen <span>nuestros clientes</span></h2>
+                <p>Experiencias reales de clientes que vivieron la movilidad Premium con Prestige Rentals.</p>
+            </div>
+            <div class="testimonial-carousel">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">"Servicio impecable: el piloto llegó puntual y el jet estaba en perfectas condiciones. Repetiré sin dudarlo."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="img/empresaa.jpg" alt="">
+                                <div class="image-placeholder"></div>
+                            </div>
+                            <div class="author-info">
+                                <h4>Andrés López</h4>
+                                <span>Empresario</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">"La experiencia en yate fue inolvidable. Atención 10/10 y el catering espectacular."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="img/laura.jpg" alt="">
+                                <div class="image-placeholder"></div>
+                            </div>
+                            <div class="author-info">
+                                <h4>Carolina Méndez</h4>
+                                <span>Influencer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Experiencias (antes Talleres) -->
+    <section class="workshops" id="experiencias">
+        <div class="container">
+            <div class="section-header">
+                <h2>Experiencias <span>VIP</span></h2>
+                <p>Actividades exclusivas para clientes que buscan algo diferente.</p>
+            </div>
+            <div class="workshop-grid">
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="img/Tour Aéreo Privado.jpg" alt="Tour aéreo">
+                        <span class="date-badge">A solicitud</span>
+                    </div>
+                    <div class="workshop-info">
+                        <h3>Tour Aéreo Privado</h3>
+                        <p class="workshop-excerpt">Vuela sobre los paisajes más espectaculares con un guía y servicio a bordo.</p>
+                        <div class="workshop-meta">
+                            <span><i class="fas fa-clock"></i> Desde 1 hora</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Rutas personalizadas</span>
+                        </div>
+                        <div class="workshop-footer">
+                            <span class="price">Desde Lps 1,200</span>
+                            <button class="btn-workshop">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="img/Cena en yate privado.jpg" alt="Cena en yate">
+                        <span class="date-badge">A solicitud</span>
+                    </div>
+                    <div class="workshop-info">
+                        <h3>Cena en yate privado</h3>
+                        <p class="workshop-excerpt">Cena gourmet con vista al mar en un ambiente íntimo y exclusivo.</p>
+                        <div class="workshop-meta">
+                            <span><i class="fas fa-clock"></i> 3-4 horas</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Zonas costeras</span>
+                        </div>
+                        <div class="workshop-footer">
+                            <span class="price">Desde Lps 1,300</span>
+                            <button class="btn-workshop">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="img/Rally de Superdeportivos.jpg" alt="Rally de superdeportivos">
+                        <span class="date-badge">Fechas limitadas</span>
+                    </div>
+                    <div class="workshop-info">
+                        <h3>Rally de Superdeportivos</h3>
+                        <p class="workshop-excerpt">Conduce una selección de superdeportivos en rutas seguras y supervisadas.</p>
+                        <div class="workshop-meta">
+                            <span><i class="fas fa-clock"></i> Medio día / día completo</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Circuitos y rutas</span>
+                        </div>
+                        <div class="workshop-footer">
+                            <span class="price">Desde  Lps 3,650</span>
+                            <button class="btn-workshop">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="workshop-cta">
+                <a href="#experiencias" class="btn-primary">Ver todas las experiencias</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Contáctanos</h2>
+                    <p>Estamos listos para ayudarte a planear tu próxima experiencia Premium. Reservas 24/7.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Oficina</h4>
+                                <p>Santa Rosa de Copán, Honduras (Oficina Central)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+504 9845-2346</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@prestigerentals.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horario</h4>
+                                <p>Atención 24/7 - Reservas por teléfono, personales o email</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Solicita una cotización</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Selección de servicio</option>
+                                <option value="autos">Renta de autos</option>
+                                <option value="aeronaves">Helicópteros / Jets</option>
+                                <option value="yates">Yates / Barcos</option>
+                                <option value="experiencias">Experiencias VIP</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Detalles de la solicitud..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Enviar solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Ofertas y novedades</h2>
+                <p>Suscríbete para recibir promociones exclusivas, lanzamientos de flota y experiencias VIP.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" class="btn-primary">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Prestige<span>Rentals</span></h3>
+                    <p>Movilidad y experiencias premium a tu alcance.</p>
+                    <p>Seguridad, lujo y servicio personalizado.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#flota">Flota</a></li>
+                        <li><a href="#reseñas">Reseñas</a></li>
+                        <li><a href="#experiencias">Experiencias</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Renta de autos</a></li>
+                        <li><a href="#">Charter aéreo</a></li>
+                        <li><a href="#">Yates y eventos</a></li>
+                        <li><a href="#">Plan corporativo</a></li>
+                        <li><a href="#">Servicios VIP</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Santa Rosa de Copán, Honduras</li>
+                        <li><i class="fas fa-phone-alt"></i> +504 9845-2346</li>
+                        <li><i class="fas fa-envelope"></i> info@prestigerentals.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2025 Prestige Rentals. Todos los derechos reservados.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Términos y condiciones</a>
+                    <a href="#">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/50460000000" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+
+// Carrusel de testimonios
+document.addEventListener("DOMContentLoaded", () => {
+  const slides = document.querySelectorAll(".testimonial-slide");
+  const prevBtn = document.querySelector(".testimonial-prev");
+  const nextBtn = document.querySelector(".testimonial-next");
+  const dots = document.querySelectorAll(".testimonial-dots .dot");
+
+  let current = 0;
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.remove("active");
+      dots[i].classList.remove("active");
+    });
+    slides[index].classList.add("active");
+    dots[index].classList.add("active");
+    current = index;
+  }
+
+  // Botón siguiente
+  nextBtn.addEventListener("click", () => {
+    let nextIndex = (current + 1) % slides.length;
+    showSlide(nextIndex);
+  });
+
+  // Botón anterior
+  prevBtn.addEventListener("click", () => {
+    let prevIndex = (current - 1 + slides.length) % slides.length;
+    showSlide(prevIndex);
+  });
+
+  // Clic en los dots
+  dots.forEach((dot, index) => {
+    dot.addEventListener("click", () => {
+      showSlide(index);
+    });
+  });
+
+  // Auto-slide cada 7 segundos (opcional)
+  setInterval(() => {
+    let nextIndex = (current + 1) % slides.length;
+    showSlide(nextIndex);
+  }, 7000);
+});
+
+// Tabs en "Nuestros Servicios"
+document.addEventListener("DOMContentLoaded", () => {
+  const tabButtons = document.querySelectorAll(".tab-btn");
+  const tabPanes = document.querySelectorAll(".tab-pane");
+
+  tabButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      // Quitar active de todos
+      tabButtons.forEach((b) => b.classList.remove("active"));
+      tabPanes.forEach((p) => p.classList.remove("active"));
+
+      // Activar el botón y el tab correspondiente
+      btn.classList.add("active");
+      const target = btn.getAttribute("data-tab");
+      document.getElementById(target).classList.add("active");
+    });
+  });
+});
+
+</script>
+</body>
+</html>
